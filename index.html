@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Learning Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>JavaScript Learning Playground</h1>
+        <p>Explore JavaScript fundamentals through interactive examples</p>
+    </header>
+    
+    <div class="container">
+        <!-- Part 1: JavaScript Basics -->
+        <section class="section full-width">
+            <h2>Part 1: JavaScript Basics</h2>
+            <p>Variables, data types, operators, and conditionals</p>
+            
+            <div class="interactive-area">
+                <h3>User Input Evaluation</h3>
+                <input type="number" id="userAge" placeholder="Enter your age">
+                <button id="evaluateAge">Evaluate Age</button>
+                <div class="output" id="ageOutput"></div>
+            </div>
+        </section>
+        
+        <!-- Part 2: JavaScript Functions -->
+        <section class="section">
+            <h2>Part 2: JavaScript Functions</h2>
+            <p>Reusable blocks of logic for common tasks</p>
+            
+            <div class="interactive-area">
+                <h3>String Formatter</h3>
+                <input type="text" id="formatInput" placeholder="Enter text">
+                <select id="formatOption">
+                    <option value="uppercase">Uppercase</option>
+                    <option value="lowercase">Lowercase</option>
+                    <option value="capitalize">Capitalize</option>
+                </select>
+                <button id="formatText">Format Text</button>
+                <div class="output" id="formatOutput"></div>
+            </div>
+            
+            <div class="interactive-area">
+                <h3>Calculate Total Price</h3>
+                <input type="number" id="price" placeholder="Price" min="0" step="0.01">
+                <input type="number" id="quantity" placeholder="Quantity" min="1">
+                <button id="calculateTotal">Calculate Total</button>
+                <div class="output" id="totalOutput"></div>
+            </div>
+        </section>
+        
+        <!-- Part 3: JavaScript Loops -->
+        <section class="section">
+            <h2>Part 3: JavaScript Loops</h2>
+            <p>Repetition and iteration for working with lists</p>
+            
+            <div class="interactive-area">
+                <h3>Multiplication Table Generator</h3>
+                <input type="number" id="tableNumber" placeholder="Enter a number" value="5">
+                <button id="generateTable">Generate Table</button>
+                <div class="output" id="tableOutput"></div>
+            </div>
+            
+            <div class="interactive-area">
+                <h3>Countdown Timer</h3>
+                <input type="number" id="countdownStart" placeholder="Seconds" min="1" max="60" value="10">
+                <button id="startCountdown">Start Countdown</button>
+                <div class="output" id="countdownOutput"></div>
+            </div>
+        </section>
+        
+        <!-- Part 4: DOM Manipulation -->
+        <section class="section full-width">
+            <h2>Part 4: DOM Manipulation</h2>
+            <p>Making a static page interactive with JavaScript</p>
+            
+            <div class="interactive-area">
+                <h3>DOM Playground</h3>
+                <button id="changeTitle">Change Title Color</button>
+                <button id="createElement">Add New Element</button>
+                <button id="toggleVisibility">Toggle Content Visibility</button>
+                <button id="resetDOM">Reset DOM</button>
+                
+                <div id="domContent">
+                    <div class="dom-element">
+                        Click me to change my color!
+                    </div>
+                    <div class="dom-element">
+                        I'm also clickable!
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>JavaScript Learning Playground - Demonstrating JS Fundamentals</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
